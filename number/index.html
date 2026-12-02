@@ -1,0 +1,791 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><base href="../"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>body{margin:0}</style></head><body>
+<title>Kuzco Imports</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Kuzco Imports: produtos Apple, eletrônicos e perfumes árabes importados. Lacrado. Original. Seu.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Caveat:wght@700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: loja de importados, confiante e próxima
+   IDEA a caixa lacrada com o selo Kuzco: tudo chega fechado, conferido e seu
+   PICTURE vitrine no hero: iPhone, AirPods e perfume sobre um palco escuro com o selo girando
+   COLOUR roxo Kuzco no hero e no fechamento, ameixa nas seções, lilás de destaque, âmbar só nos perfumes
+   TYPE Outfit 800 nos títulos, Outfit 400 no texto, Caveat nas notas à mão (como nos posts)
+   LAYOUT laptop: título à esquerda e vitrine à direita; celular: título, vitrine, botões */
+:root{color-scheme:dark;--ameixa:#1E0B30;--ameixa2:#28103f;--card:#2c1347;--roxo:#781CB9;--roxo2:#9638d8;--glow:#B98AE8;--lilas:#E9DDF6;--ambar:#B7793A;--ambar2:#E0AE72;--ink:#fff;--soft:rgba(233,221,246,.78);--line:rgba(233,221,246,.14)}
+*{box-sizing:border-box;min-width:0;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{background:var(--ameixa);color:var(--ink);font:400 16px/1.55 Outfit,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+::selection{background:var(--roxo);color:#fff}
+html{scrollbar-color:rgba(185,138,232,.45) var(--ameixa);accent-color:var(--roxo);caret-color:var(--glow)}
+.skip{position:absolute;left:16px;top:-60px;z-index:100;background:#fff;color:var(--roxo);font-weight:700;padding:12px 18px;border-radius:999px;transition:top .2s}
+.skip:focus{top:12px}
+.nw{white-space:nowrap}
+.ic{display:inline-block;vertical-align:-1px;flex:none}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.wrap{max-width:1240px;margin-inline:auto}
+.band{padding-block:clamp(64px,8vw,120px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));position:relative}
+h1,h2,h3{font-weight:800;letter-spacing:-.035em;line-height:.98;text-wrap:balance}
+p{text-wrap:pretty}
+h2{font-size:clamp(36px,5vw,60px)}
+h3{font-size:22px;letter-spacing:-.02em;line-height:1.1;font-weight:700}
+.hl{color:var(--glow)}
+.lead{font-size:clamp(17px,1.5vw,19px);color:var(--soft);max-width:34em;line-height:1.5}
+.lead b{color:#fff;font-weight:700}
+.kick{display:inline-flex;align-items:center;gap:12px;font-size:14px;font-weight:600;color:var(--lilas);margin-bottom:22px}
+.kick b{background:var(--roxo);color:#fff;border-radius:999px;padding:4px 12px;font-weight:800;font-size:13px}
+.hand{font-family:Caveat,cursive;font-weight:700;font-size:26px;line-height:1;color:var(--glow)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:700;font-size:16px;white-space:nowrap;transition:transform .2s,background .2s,box-shadow .2s}
+.btn svg{width:20px;height:20px;flex:none}
+.btn:active{transform:scale(.97)}
+.btn.w{background:#fff;color:var(--roxo)}
+.btn.w:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(30,11,48,.35)}
+.btn.p{background:var(--roxo);color:#fff}
+.btn.p:hover{background:var(--roxo2);transform:translateY(-2px)}
+.btn.g{border:1.5px solid rgba(255,255,255,.45);color:#fff}
+.btn.g:hover{background:rgba(255,255,255,.1)}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--lilas);outline-offset:3px}
+
+/* nav */
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--ameixa);z-index:60}
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));transition:background .3s,box-shadow .3s}
+.nav.on{background:rgba(30,11,48,.86);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 1px 0 var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:28px;height:72px}
+.logo{display:flex;align-items:center;gap:9px;flex:none}
+.logo img{height:34px;width:auto}
+.logo .w{font-size:27px;font-weight:700;letter-spacing:-.045em;line-height:1}
+.logo .i{font-size:13px;font-weight:400;margin-top:8px;color:var(--lilas)}
+.links{display:flex;gap:26px;margin-left:auto;font-size:15px;font-weight:500;color:var(--lilas)}
+.links a{position:relative;padding-block:12px}
+.links a:hover,.links a[aria-current]{color:#fff}
+.links a[aria-current]::after{content:"";position:absolute;left:0;right:0;bottom:4px;height:2px;border-radius:2px;background:var(--glow)}
+.nav .btn{min-height:44px;padding:0 20px;font-size:15px}
+.menu{display:none;width:44px;height:44px;border-radius:12px;border:1.5px solid rgba(255,255,255,.3);margin-left:auto}
+.menu span{display:block;width:18px;height:2px;background:#fff;margin:4px auto;border-radius:2px}
+
+/* hero */
+.hero{background:radial-gradient(900px 900px at 0% 30%,#9a3be0,#781CB9 45%,#5a128c 100%);margin-top:-76px;padding-top:calc(76px + clamp(40px,6vw,80px));overflow:hidden}
+.hero .wm{position:absolute;right:max(-4vw,-60px);bottom:-14%;height:118%;width:auto;max-width:none;opacity:.14;pointer-events:none}
+.hero{min-height:min(100svh,940px);display:flex;align-items:center}
+.hero>.wrap{width:100%}
+.hero .wrap{position:relative}
+.hero .wrap>div{max-width:760px}
+.hero h1{font-size:clamp(64px,10vw,150px);margin-bottom:30px}
+.hero h1 .d{color:var(--ameixa)}
+.hero .lead{color:rgba(255,255,255,.9);margin-bottom:34px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.hero .note{margin-top:36px;color:var(--lilas);font-size:28px}
+.trust{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:44px;padding-top:24px;border-top:1px solid rgba(255,255,255,.2);font-size:15px;font-weight:500;color:rgba(255,255,255,.88)}
+.trust span{display:flex;align-items:center;gap:8px}
+.trust svg{width:18px;height:18px;color:var(--lilas)}
+
+.seal .ring{transform-origin:50% 50%;animation:spin 26s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.chip{display:inline-flex;align-items:center;gap:7px;padding:7px 13px;border-radius:999px;background:rgba(233,221,246,.1);border:1px solid var(--line);font-size:13px;font-weight:600;color:var(--lilas);white-space:nowrap;width:max-content}
+.chip i{width:7px;height:7px;border-radius:50%;background:var(--glow)}
+.chip.am{color:var(--ambar2);border-color:rgba(183,121,58,.4);background:rgba(183,121,58,.12)}
+.chip.am i{background:var(--ambar)}
+
+/* marquee */
+.mq{background:var(--ameixa);border-block:1px solid var(--line);overflow:hidden;padding-block:20px}
+.mq .t{display:flex;width:max-content;animation:mq 38s linear infinite}
+.mq:hover .t{animation-play-state:paused}
+.mq .t span{display:flex;align-items:center;gap:28px;padding-right:28px;font-size:clamp(20px,2.4vw,28px);font-weight:700;letter-spacing:-.02em;white-space:nowrap}
+.mq .t span img{height:24px;opacity:.6}
+.mq .t .am{color:var(--ambar2)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* sections */
+.head{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px 56px;align-items:end;margin-bottom:48px}
+.head .lead{margin-bottom:6px}
+.sub{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;margin:0 0 22px}
+.sub h3{font-size:clamp(24px,2.4vw,30px)}
+.dark{background:radial-gradient(800px 900px at -10% 30%,rgba(185,138,232,.18),rgba(120,28,185,.1) 40%,transparent 70%),var(--ameixa)}
+
+.grid-e{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.pc{position:relative;border-radius:24px;background:linear-gradient(170deg,var(--card),#1c0a2d);border:1px solid var(--line);padding:20px;display:flex;flex-direction:column;overflow:hidden;transition:transform .25s,border-color .25s}
+.pc:hover{transform:translateY(-4px);border-color:rgba(185,138,232,.45)}
+.pc .art{height:200px;display:grid;place-items:center;margin:-4px -4px 16px;border-radius:16px;background:radial-gradient(90% 90% at 0% 50%,rgba(185,138,232,.28),transparent 65%),#1a0929}
+.pc .art svg{height:84%;width:auto;max-width:92%;filter:drop-shadow(0 14px 16px rgba(0,0,0,.45))}
+.pc p{color:var(--soft);font-size:15px;margin:6px 0 16px;flex:1}
+.go{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:15px;color:var(--lilas)}
+.go::after{content:"";width:16px;height:2px;background:currentColor;box-shadow:none;transition:width .2s}
+.pc:hover .go::after{width:26px}
+.wide{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;border-radius:24px;padding:24px 28px;background:var(--roxo);margin-top:0}
+.wide b{font-size:clamp(20px,2vw,24px);font-weight:700;letter-spacing:-.02em}
+.wide span{color:rgba(255,255,255,.85);display:block;font-size:15px;margin-top:2px}
+
+.perf{margin-top:72px}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);font-size:14px;font-weight:600;color:var(--lilas)}
+.filters button:hover{border-color:rgba(183,121,58,.6)}
+.filters button[aria-pressed=true]{background:var(--ambar);border-color:var(--ambar);color:#fff}
+.rail{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin;scrollbar-color:rgba(185,138,232,.4) transparent}
+.pf-card{position:relative;flex:0 0 clamp(220px,23%,270px);scroll-snap-align:start;border-radius:24px;background:linear-gradient(175deg,#2a1240,#170823);border:1px solid var(--line);padding:16px 16px 18px;display:flex;flex-direction:column;transition:border-color .25s}
+.pf-card:hover{border-color:rgba(183,121,58,.6)}
+.pf-card .img{height:250px;border-radius:16px;display:grid;place-items:center;margin-bottom:14px;background:#fff;overflow:hidden}
+.pf-card .img{position:relative}
+.pf-card .img img{position:absolute;inset:7%;height:86%;width:86%;object-fit:contain;filter:drop-shadow(0 10px 12px rgba(30,11,48,.18));transition:transform .35s}
+.pf-card:hover .img img{transform:scale(1.05)}
+.pf-card .br{font-size:13px;font-weight:600;color:var(--ambar2)}
+.pf-card h4{font-size:21px;font-weight:700;letter-spacing:-.02em;line-height:1.1;margin:3px 0 8px}
+.pf-card .nt{font-size:14px;color:var(--soft);margin-bottom:14px;flex:1}
+.pf-card .go{color:var(--ambar2)}
+.pf-card .go::before{content:"";position:absolute;inset:0;border-radius:24px}
+.pf-card:focus-within{border-color:var(--ambar)}
+.ctrl{display:flex;gap:8px}
+.ctrl button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center}
+.ctrl button:hover{background:rgba(233,221,246,.1)}
+.ctrl svg{width:18px;height:18px}
+.pnote{margin-top:16px;color:var(--soft);font-size:14px}
+.pnote a{color:var(--ambar2);font-weight:600}
+
+/* entrega */
+.box{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.boxart{position:relative;aspect-ratio:1/1;border-radius:32px;background:radial-gradient(100% 80% at 0% 40%,rgba(185,138,232,.3),transparent 60%),linear-gradient(160deg,#2b1048,#160822);border:1px solid var(--line);overflow:hidden}
+.boxart svg{position:absolute;inset:0;width:100%;height:100%}
+.boxart .hand{position:absolute;right:8%;bottom:7%;transform:rotate(-5deg)}
+.feat{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:34px}
+.feat{gap:26px 32px}
+.feat div{padding-top:18px;border-top:1px solid var(--line)}
+.feat svg{width:28px;height:28px;color:var(--glow);margin-bottom:10px}
+.feat b{display:block;font-size:17px;font-weight:700;margin-bottom:3px}
+.feat p{font-size:14.5px;color:var(--soft);line-height:1.45}
+
+/* passos */
+.steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;counter-reset:s;position:relative}
+.steps{gap:24px}
+.steps li{list-style:none;position:relative;padding-right:8px}
+.steps li:not(:last-child)::after{content:"";position:absolute;top:20px;left:52px;right:-12px;height:2px;background:linear-gradient(90deg,var(--roxo),rgba(120,28,185,.25))}
+.steps .n{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--roxo);font-weight:800;margin-bottom:18px}
+.steps li:last-child .n{background:#fff;color:var(--roxo)}
+.steps b{display:block;font-size:18px;font-weight:700;letter-spacing:-.01em;margin-bottom:6px}
+.steps p{font-size:14.5px;color:var(--soft);line-height:1.45}
+.chat{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:16px;margin-top:16px}
+.start{border-radius:24px;padding:28px;background:var(--roxo);display:flex;flex-direction:column;justify-content:space-between;gap:20px}
+.start b{display:block;text-wrap:balance;font-size:clamp(24px,2.4vw,32px);font-weight:800;letter-spacing:-.03em;line-height:1.05}
+.start p{color:rgba(255,255,255,.85);margin-top:10px}
+.start .hand{color:var(--lilas)}
+.bub{max-width:85%;padding:12px 16px;border-radius:18px;font-size:15px;background:#2d1447;border:1px solid var(--line);width:fit-content}
+.bub small{display:block;font-size:13px;color:rgba(233,221,246,.68);margin-top:2px}
+.bub.me{background:var(--roxo);border-color:transparent;justify-self:end}
+.chatbox{display:flex;flex-direction:column;gap:10px;padding:22px;border-radius:24px;background:rgba(233,221,246,.04);border:1px solid var(--line)}
+.chatbox .bub.me{align-self:flex-end}
+
+/* confere */
+.check{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.ck{border-radius:24px;background:linear-gradient(170deg,var(--card),#1c0a2d);border:1px solid var(--line);overflow:hidden;display:flex;flex-direction:column}
+.ck .vis{height:170px;position:relative;background:radial-gradient(90% 90% at 0% 60%,rgba(185,138,232,.22),transparent 65%),#1a0929;display:grid;place-items:center;padding:16px}
+.ck .tx{padding:18px 20px 22px}
+.ck .k{font-size:13px;font-weight:800;background:var(--roxo);border-radius:999px;padding:3px 10px;display:inline-block;margin-bottom:12px}
+.ck p{font-size:14.5px;color:var(--soft);line-height:1.45;margin-top:6px}
+.ck p b{color:#fff}
+.tab{background:var(--lilas);color:var(--ameixa);font-size:13px;font-weight:800;letter-spacing:.12em;padding:7px 18px;border-radius:6px;box-shadow:0 8px 14px rgba(0,0,0,.35)}
+.lbl{background:var(--lilas);color:var(--ameixa);border-radius:10px;padding:10px 12px;font-size:13px;line-height:1.35;width:164px;transform:rotate(-4deg);box-shadow:0 10px 18px rgba(0,0,0,.35)}
+.lbl b{font-size:15px;font-weight:800;display:block;letter-spacing:.02em}
+.url{width:100%;max-width:220px;border-radius:12px;background:#120619;border:1px solid var(--line);padding:10px}
+.url .bar{border-radius:8px;background:#24103a;padding:7px 10px;font-size:13px;color:var(--lilas);margin-bottom:8px;display:flex;align-items:center;gap:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.url .in{display:flex;gap:6px}
+.url .in span{flex:1;border-radius:8px;border:1px solid var(--line);padding:6px 8px;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.url .in i{font-style:normal;background:var(--roxo);border-radius:8px;padding:6px 9px;font-size:13px;font-weight:700}
+.flags{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.flags span{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;padding:6px 10px;border-radius:999px;border:1px solid rgba(233,221,246,.3);white-space:nowrap}
+.flags span.ok{background:var(--roxo);border-color:var(--roxo)}
+
+/* instagram */
+.ig{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.4fr);gap:48px;align-items:center}
+.feed{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.feed a{border-radius:14px;overflow:hidden;aspect-ratio:4/5;border:1px solid var(--line);transition:transform .25s}
+.feed a:hover{transform:translateY(-4px) rotate(-1deg)}
+.feed img{width:100%;height:100%;object-fit:cover}
+
+/* faq */
+.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:56px;align-items:start}
+.faq .side{position:sticky;top:100px}
+.faq .side .btn{margin-top:28px}
+.qa{border-top:1px solid var(--line)}
+.qa details{border-bottom:1px solid var(--line)}
+.qa summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:22px 0;font-size:clamp(17px,1.6vw,20px);font-weight:600;cursor:pointer}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary i{flex:none;width:34px;height:34px;border-radius:50%;background:rgba(233,221,246,.08);position:relative;transition:background .2s,transform .3s}
+.qa summary i::before,.qa summary i::after{content:"";position:absolute;left:50%;top:50%;width:13px;height:2px;background:var(--lilas);transform:translate(-50%,-50%);border-radius:2px}
+.qa summary i::after{transform:translate(-50%,-50%) rotate(90deg);transition:transform .3s}
+.qa details[open] summary i{background:var(--roxo)}
+.qa details[open] summary i::after{transform:translate(-50%,-50%) rotate(0)}
+.qa summary:hover{color:var(--glow)}
+.qa .a{padding:0 56px 24px 0;color:var(--soft);font-size:16px;line-height:1.6}
+.qa .a b{color:#fff}
+
+/* final */
+.final{background:radial-gradient(900px 700px at 50% 120%,#9a3be0,#781CB9 50%,#5a128c 100%);text-align:center;overflow:hidden}
+.final .wm{position:absolute;left:50%;bottom:-30%;width:min(80vw,640px);transform:translateX(-50%);opacity:.08}
+.final h2{font-size:clamp(42px,6.4vw,88px);max-width:12em;margin:0 auto 22px;position:relative}
+.final h2 .d{color:var(--ameixa)}
+.final .lead{margin:0 auto 34px;color:rgba(255,255,255,.9);position:relative}
+.final .ctas{justify-content:center;position:relative}
+.final .hand{margin-top:26px;color:var(--lilas);position:relative}
+
+/* footer */
+footer{background:#160822;padding-block:56px calc(36px + env(safe-area-inset-bottom,0px))}
+.ft{display:grid;grid-template-columns:minmax(0,1.3fr) repeat(3,minmax(0,1fr));gap:36px}
+.ft .fh{font-size:14px;font-weight:600;color:rgba(233,221,246,.55);margin-bottom:14px}
+.ft ul{list-style:none;display:grid;gap:0;font-size:15px}
+.ft ul a{display:inline-block;padding-block:8px}
+.ft ul a:hover{color:var(--glow)}
+.ft .tagl{color:var(--soft);margin-top:16px;max-width:22em;font-size:15px}
+.warn{margin-top:44px;display:flex;gap:14px;align-items:flex-start;padding:16px 18px;border-radius:16px;background:rgba(183,121,58,.1);border:1px solid rgba(183,121,58,.35);font-size:14.5px;color:var(--lilas)}
+.warn svg{flex:none;width:22px;height:22px;color:var(--ambar2);margin-top:1px}
+.legal{margin-top:28px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px;color:rgba(233,221,246,.5)}
+
+/* wa float */
+.fab{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:40;width:58px;height:58px;border-radius:50%;background:#fff;color:var(--roxo);display:grid;place-items:center;box-shadow:0 12px 30px rgba(30,11,48,.5);transition:transform .2s}
+.fab:hover{transform:scale(1.07)}
+.fab{transition:transform .2s,opacity .25s}
+.fab.hide{opacity:0;pointer-events:none;transform:scale(.85)}
+.fab svg{width:28px;height:28px}
+
+@media(max-width:1080px){
+.links{gap:18px;font-size:14px}
+.grid-e{grid-template-columns:repeat(2,minmax(0,1fr))}
+.steps{grid-template-columns:minmax(0,1fr)}
+.steps li{display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:18px;padding-bottom:4px}
+.steps li .n{grid-row:span 2;margin:0}
+.steps li:not(:last-child)::after{top:48px;bottom:-22px;left:19px;right:auto;width:2px;height:auto;background:linear-gradient(var(--roxo),rgba(120,28,185,.25))}
+.check{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:860px){
+.links,.nav .wrap>.btn{display:none}
+.menu{display:block}
+.nav.open .links{display:flex;flex-direction:column;position:absolute;left:0;right:0;top:72px;background:rgba(30,11,48,.97);padding:12px max(5vw,16px) 24px;gap:0;font-size:18px;border-bottom:1px solid var(--line)}
+.nav.open .links a{padding:14px 0;border-bottom:1px solid var(--line)}
+.nav.open{background:rgba(30,11,48,.97)}
+.head,.box,.ig,.faq,.chat{grid-template-columns:minmax(0,1fr)}
+.faq .side{position:static}
+.ig .feed{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media(max-width:600px){
+.hero h1{font-size:clamp(52px,17vw,76px)}
+.grid-e{gap:12px}
+.pc{padding:14px}
+.pc .art{height:150px}
+.pc h3{font-size:18px}
+.pc p{font-size:14px}
+.steps,.check,.feat,.chat{grid-template-columns:minmax(0,1fr)}
+.hero .trust{display:none}
+.hero .wm{height:70%;bottom:-6%;right:-28%}
+.hero{min-height:0}
+.box>.boxart{order:2}
+.feed{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.ft{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ft>div:first-child{grid-column:1/-1}
+.qa .a{padding-right:0}
+.ctas .btn{flex:1 1 100%}
+.pf-card{flex-basis:78%}
+.trust{font-size:14px}
+}
+/*v4*/
+/* link na bio (#number) */
+body.bio-mode>*:not(#number){display:none!important}
+body.bio-mode #number{display:flex}
+.bio{min-height:100svh;position:relative;overflow:hidden;justify-content:center;background:radial-gradient(700px 800px at 0% 20%,#9a3be0,#781CB9 45%,#4e0f7c 100%);padding:calc(48px + env(safe-area-inset-top,0px)) max(5vw,16px,env(safe-area-inset-right,0px)) calc(40px + env(safe-area-inset-bottom,0px)) max(5vw,16px,env(safe-area-inset-left,0px))}
+.bio-wm{position:absolute;right:-22%;bottom:-8%;height:78%;width:auto;max-width:none;opacity:.12;pointer-events:none}
+.bio-col{position:relative;width:100%;max-width:440px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.bio-seal{width:118px;height:118px;filter:drop-shadow(0 14px 24px rgba(30,11,48,.45));margin-bottom:20px}
+.bio-name{font-size:clamp(34px,9vw,44px);margin-bottom:8px}
+.bio-tag{font-size:20px;font-weight:700;letter-spacing:-.02em;color:#fff}
+.bio-tag span{color:#2a0b45;background:var(--lilas);padding:0 8px;border-radius:8px}
+.bio-sub{margin-top:10px;color:rgba(255,255,255,.86);font-size:15.5px;max-width:26em}
+.bio-lbl{margin:34px 0 12px;font-size:14px;font-weight:600;color:var(--lilas);align-self:flex-start}
+.bio-links{display:grid;gap:12px;width:100%}
+.bl{display:flex;align-items:center;gap:14px;min-height:76px;padding:12px 18px 12px 12px;border-radius:22px;text-align:left;background:rgba(30,11,48,.38);border:1px solid rgba(233,221,246,.2);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:transform .2s,background .2s,border-color .2s}
+.bl:hover{transform:translateY(-2px);background:rgba(30,11,48,.55);border-color:rgba(233,221,246,.4)}
+.bl:active{transform:scale(.98)}
+.bl .ico{flex:none;width:52px;height:52px;border-radius:16px;display:grid;place-items:center;background:var(--roxo);color:#fff}
+.bl .ico svg{width:24px;height:24px}
+.bl .ico img{height:24px;width:auto}
+.bl .tx{flex:1;display:flex;flex-direction:column;gap:2px}
+.bl b{font-size:17px;font-weight:700;letter-spacing:-.01em}
+.bl small{font-size:14px;color:rgba(233,221,246,.82)}
+.bl .ar{flex:none;width:20px;height:20px;opacity:.7;transition:transform .2s}
+.bl:hover .ar{transform:translateX(3px);opacity:1}
+.bl.main{background:#fff;color:var(--ameixa);border-color:#fff}
+.bl.main small{color:#5b4a6e}
+.bl.main .ar{color:var(--roxo)}
+.bl.main:hover{background:#fff}
+.bio-note{margin-top:22px;color:var(--lilas);font-size:24px}
+.bio-ig{margin-top:30px;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border-radius:999px;font-weight:600;font-size:15px;color:#fff;border:1px solid rgba(255,255,255,.35)}
+.bio-ig svg{width:18px;height:18px}
+.bio-ig:hover{background:rgba(255,255,255,.1)}
+
+/* capsule nav */
+.nav{padding-top:14px}
+.nav.on{background:none;box-shadow:none;backdrop-filter:none;-webkit-backdrop-filter:none}
+.nav .wrap{height:62px;max-width:1180px;padding:0 9px 0 22px;border-radius:999px;background:rgba(30,11,48,.42);backdrop-filter:blur(16px) saturate(140%);-webkit-backdrop-filter:blur(16px) saturate(140%);border:1px solid rgba(233,221,246,.16);box-shadow:0 12px 32px rgba(20,6,34,.22);transition:background .3s}
+.nav.on .wrap{background:rgba(30,11,48,.86)}
+html{scroll-padding-top:96px}
+/* unboxing */
+.unbox{background:#190928;position:relative}
+.ub-track{height:300vh}
+.ub-stick{position:sticky;top:0;height:100svh;display:flex;align-items:center;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));padding-top:76px;overflow:hidden}
+.ub-stick>.wrap{width:100%}
+.ub-grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:40px;align-items:center}
+.ub-copy .lead{margin-top:22px}
+.ub-meter{margin-top:34px;height:4px;border-radius:4px;background:rgba(233,221,246,.12);max-width:320px;overflow:hidden}
+.ub-meter i{display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--roxo),var(--glow));transform-origin:left;transform:scaleX(0)}
+.ub-hint{margin-top:14px;font-size:24px;transition:opacity .3s}
+.ub-stage{position:relative;aspect-ratio:1/1;max-height:min(74svh,640px);width:100%;justify-self:center;border-radius:36px;background:radial-gradient(90% 70% at 50% 60%,rgba(185,138,232,.2),transparent 70%)}
+.ub-svg{position:absolute;inset:4% 15%;width:70%;height:92%;overflow:visible}
+#ubLid,#ubCard,#ubTapeLow{transform-box:view-box;will-change:transform}
+.ub-card{position:absolute;left:var(--x);top:var(--y);width:min(220px,31%);padding:16px 16px 15px;border-radius:18px;background:rgba(36,14,58,.72);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid rgba(233,221,246,.16);box-shadow:0 14px 30px rgba(10,3,18,.35);opacity:0;transform:translateY(16px);transition:opacity .45s cubic-bezier(.2,.7,.2,1),transform .45s cubic-bezier(.2,.7,.2,1)}
+.ub-card.r{left:auto;right:0}
+.ub-card.on{opacity:1;transform:none}
+.ub-card svg{width:24px;height:24px;color:var(--glow);margin-bottom:8px}
+.ub-card b{display:block;font-size:16px;font-weight:700;margin-bottom:3px}
+.ub-card p{font-size:14px;color:var(--soft);line-height:1.4}
+/* stepper */
+.st-tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.st-tabs button{display:flex;flex-direction:column;align-items:center;gap:10px;padding:8px 4px 14px;border-radius:16px;color:var(--soft);font-weight:600;font-size:15px;transition:color .2s}
+.st-tabs button .n{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;font-weight:800;font-size:18px;border:1.5px solid var(--line);background:rgba(233,221,246,.04);transition:background .25s,border-color .25s,color .25s}
+.st-tabs button:hover{color:#fff}
+.st-tabs button[aria-selected=true]{color:#fff}
+.st-tabs button[aria-selected=true] .n{background:var(--roxo);border-color:var(--roxo);color:#fff;box-shadow:0 0 0 6px rgba(120,28,185,.25)}
+.st-tabs button.done .n{border-color:rgba(185,138,232,.5);color:var(--glow)}
+.st-bar{height:6px;border-radius:6px;background:rgba(233,221,246,.08);margin:6px 0 18px;overflow:hidden}
+.st-bar i{display:block;height:100%;width:20%;border-radius:6px;background:linear-gradient(90deg,var(--roxo),var(--glow));transition:width .6s cubic-bezier(.2,.7,.2,1)}
+.st-panel{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:20px;border-radius:28px;padding:clamp(22px,3vw,40px);background:linear-gradient(160deg,#2a1143,#1a0929);border:1px solid var(--line);min-height:300px}
+.st-copy{display:flex;flex-direction:column;align-items:flex-start;gap:10px}
+.st-k{font-family:Caveat,cursive;font-weight:700;font-size:26px;color:var(--glow);line-height:1}
+.st-copy h3{font-size:clamp(28px,3vw,40px)}
+.st-copy p{color:var(--soft);font-size:17px;max-width:30em;margin-bottom:12px}
+.st-copy .btn{margin-top:auto}
+.st-chat{display:flex;flex-direction:column;gap:10px;justify-content:center;padding:18px;border-radius:22px;background:rgba(10,3,18,.28)}
+.st-chat .bub{animation:bub .4s cubic-bezier(.2,.7,.2,1) both}
+.st-chat .bub:nth-child(2){animation-delay:.25s}
+.st-chat .bub.me{align-self:flex-end}
+@keyframes bub{from{opacity:0;transform:translateY(10px)}}
+/* faq cards */
+.qa{border-top:0;display:grid;gap:10px}
+.qa details{border:1px solid var(--line);border-radius:20px;padding:0 20px;background:rgba(233,221,246,.03);transition:background .25s,border-color .25s}
+.qa details[open]{background:rgba(120,28,185,.14);border-color:rgba(185,138,232,.35)}
+.qa summary{padding:20px 0}
+.qa .a{padding:0 48px 22px 0}
+/* footer card */
+footer.band{background:var(--ameixa)}
+.fcard{border-radius:36px;padding:clamp(28px,4vw,52px);border:1px solid rgba(233,221,246,.12);background:linear-gradient(118deg,#1b0a2b 0%,#1b0a2b 38%,rgba(185,138,232,.32) 50%,#2b0f47 60%,#1b0a2b 82%)}
+@media(max-width:860px){
+.nav .wrap{padding-left:18px}
+.nav.open .wrap{border-radius:28px 28px 0 0;background:rgba(30,11,48,.97)}
+.nav.open .links{top:76px;left:max(5vw,16px);right:max(5vw,16px);border-radius:0 0 28px 28px;border:1px solid rgba(233,221,246,.16);border-top:0;padding:4px 22px 18px}
+.nav.open{background:none}
+.ub-track{height:auto}
+.ub-stick{position:static;height:auto;padding-block:72px;display:block}
+.ub-grid{grid-template-columns:minmax(0,1fr)}
+.ub-meter,.ub-hint{display:none}
+.ub-stage{aspect-ratio:auto;max-height:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;background:none}
+.ub-svg{position:relative;inset:auto;width:100%;grid-column:1/-1;aspect-ratio:600/520;height:auto;max-width:480px;justify-self:center;overflow:hidden}
+.ub-card,.ub-card.r{position:static;width:auto;opacity:1;transform:none}
+.st-tabs .t{display:none}
+.st-panel{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:600px){
+.ub-stage{grid-template-columns:minmax(0,1fr)}
+.st-tabs button .n{width:42px;height:42px}
+.st-chat{padding:12px}
+.fcard{border-radius:28px}
+}
+@media(max-width:860px) and (max-height:520px){.ub-svg{max-width:340px}.bio{padding-top:28px}.bio-seal{width:84px;height:84px;margin-bottom:12px}}
+@media(prefers-reduced-motion:reduce){.ub-track{height:auto}.ub-stick{position:static;height:auto;padding-block:96px}.ub-card{opacity:1;transform:none}.ub-meter,.ub-hint{display:none}}
+
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+
+<section class="bio" id="number" hidden aria-label="Links da Kuzco Imports">
+  <img class="bio-wm" src="img/lhama.png" alt="" width="435" height="500">
+  <div class="bio-col">
+    <svg class="bio-seal" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="bioSp" d="M100,100 m-72,0 a72,72 0 1,1 144,0 a72,72 0 1,1 -144,0"/></defs><circle cx="100" cy="100" r="96" fill="#781CB9"/><circle cx="100" cy="100" r="88" fill="none" stroke="#E9DDF6" stroke-opacity=".55" stroke-width="1.5"/><circle cx="100" cy="100" r="56" fill="none" stroke="#E9DDF6" stroke-opacity=".55" stroke-width="1.5"/><g class="ring"><text font-family="Outfit" font-weight="700" font-size="17" letter-spacing="3.2" fill="#fff"><textPath href="#bioSp">ORIGINAL • LACRADO • KUZCO IMPORTS •</textPath></text></g><image href="img/lhama.png" x="70" y="66" width="60" height="69"/></svg>
+    <h1 class="bio-name">Kuzco Imports</h1>
+    <p class="bio-tag">Lacrado. Original. <span>Seu.</span></p>
+    <p class="bio-sub">Apple, eletrônicos e perfumes árabes importados, com procedência.</p>
+    <p class="bio-lbl">Links úteis</p>
+    <nav class="bio-links">
+      <a class="bl main" data-wa="Oi, Gabriel! Vim pelo link da bio e quero comprar." href="#"><span class="ico"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.8 14.1c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.3Z"/></svg></span><span class="tx"><b>Compre no WhatsApp</b><small>Gabriel da Kuzco</small></span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="bl" href="#topo" id="bioSite"><span class="ico"><img src="img/lhama.png" alt="" width="21" height="24"></span><span class="tx"><b>Nosso site</b><small>Confira alguns produtos</small></span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="bl" href="#" id="bioGrupo" target="_blank" rel="noopener"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8Z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></span><span class="tx"><b>Grupo de ofertas</b><small>Focado em produtos Apple e perfumes</small></span><svg class="ar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </nav>
+    <p class="hand bio-note">a gente responde rapidinho</p>
+    <a class="bio-ig" href="https://www.instagram.com/kuzco.imports/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@kuzco.imports</a>
+  </div>
+</section>
+<a class="skip" href="#produtos">Pular para os produtos</a>
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="logo" href="#topo" aria-label="Kuzco Imports, início"><img src="img/lhama.png" alt="" width="30" height="34"><span class="w">kuzco</span><span class="i">imports</span></a>
+    <nav class="links" id="links">
+      <a href="#produtos">Produtos</a>
+      <a href="#entrega">A embalagem</a>
+      <a href="#como-funciona">Como funciona</a>
+      <a href="#confere">Confira o lacre</a>
+      <a href="#faq">Dúvidas</a>
+    </nav>
+    <a class="btn w" data-wa="Oi! Vim pelo site da Kuzco e queria fazer um pedido." href="#">Chamar no WhatsApp</a>
+    <button class="menu" id="menu" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="topo">
+<section class="band hero">
+  <img class="wm" src="img/lhama.png" alt="" width="435" height="500">
+  <div class="wrap">
+    <div>
+      <h1>Lacrado.<br>Original.<br><span class="d">Seu.</span></h1>
+      <p class="lead">Produtos Apple, eletrônicos e perfumes árabes importados, com procedência. E você fala com <b>gente de verdade, do primeiro oi ao <span class="nw">pós-venda.</span></b></p>
+      <div class="ctas">
+        <a class="btn w" data-wa="Oi! Vim pelo site da Kuzco e queria saber o que está disponível." href="#"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.8 14.1c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.3Z"/></svg>Chamar no WhatsApp</a>
+        <a class="btn g" href="#produtos">Ver produtos</a>
+      </div>
+      <div class="trust">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Lacrado de fábrica</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg>Original com procedência</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a8 8 0 0 1-11.8 7L4 20l1.1-4.6A8 8 0 1 1 21 12Z"/></svg>Atendimento humano</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="mq" aria-hidden="true"><div class="t" id="mq"></div></div>
+
+<section class="band dark" id="produtos">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="kick"><b>01</b>Produtos</span><h2>O que você encontra <span class="hl">na Kuzco.</span></h2></div>
+      <p class="lead">De produtos Apple a perfumes árabes, tudo importado, lacrado e com procedência. A disponibilidade muda rápido, então chama a gente e confere o que tem hoje.</p>
+    </div>
+
+    <div class="sub"><h3>Apple e eletrônicos</h3></div>
+    <div class="grid-e" id="eletro"></div>
+
+    <div class="perf">
+      <div class="sub">
+        <h3>Perfumes árabes</h3>
+        <div class="filters" id="filters"></div>
+      </div>
+      <div class="rail" id="rail" tabindex="0" aria-label="Perfumes árabes"></div>
+      <div class="sub" style="margin-top:14px">
+        <p class="pnote">33 fragrâncias no catálogo 2026. <a data-wa="Oi! Queria receber o catálogo de perfumes árabes da Kuzco." href="#">Pedir o catálogo completo no WhatsApp</a></p>
+        <div class="ctrl"><button id="prev" aria-label="Anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M15 5 8 12l7 7"/></svg></button><button id="next" aria-label="Próximo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="m9 5 7 7-7 7"/></svg></button></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="unbox" id="entrega">
+  <div class="ub-track" id="ubTrack">
+    <div class="ub-stick">
+      <div class="wrap ub-grid">
+        <div class="ub-copy">
+          <span class="kick"><b>02</b>A embalagem</span>
+          <h2>Chega fechado. <span class="hl">Quem abre é você.</span></h2>
+          <p class="lead">Lá nos Andes, perto de Cusco, a lhama é quem carrega a carga com cuidado até o destino. É o que a gente faz com cada pedido: o produto sai lacrado, vai com o <b>selo Kuzco</b> fechando a embalagem e só é aberto por você.</p>
+          <div class="ub-meter" aria-hidden="true"><i id="ubMeter"></i></div>
+          <p class="hand ub-hint" aria-hidden="true">rola pra abrir a caixa ↓</p>
+        </div>
+        <div class="ub-stage" id="ubStage">
+          <svg class="ub-svg" viewBox="0 0 520 520" aria-label="Caixa da Kuzco lacrada com o selo, abrindo" role="img">
+            <defs>
+              <linearGradient id="ubBody" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8a2fd0"/><stop offset="1" stop-color="#5a128c"/></linearGradient>
+              <linearGradient id="ubLidG" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a24fe6"/><stop offset="1" stop-color="#7a22bd"/></linearGradient>
+              <linearGradient id="ubCardG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9a3be0"/><stop offset="1" stop-color="#781CB9"/></linearGradient>
+              <radialGradient id="ubLight" cx=".5" cy="1" r=".9"><stop offset="0" stop-color="#E9DDF6" stop-opacity=".9"/><stop offset=".45" stop-color="#B98AE8" stop-opacity=".35"/><stop offset="1" stop-color="#B98AE8" stop-opacity="0"/></radialGradient>
+              <path id="ubSealPath" d="M0,0 m-40,0 a40,40 0 1,1 80,0 a40,40 0 1,1 -80,0"/>
+              <clipPath id="ubClip"><rect x="0" y="0" width="520" height="262"/></clipPath>
+            </defs>
+            <ellipse cx="260" cy="462" rx="190" ry="22" fill="#000" opacity=".38"/>
+            <path id="ubBeam" d="M130 262 L60 20 H460 L390 262Z" fill="url(#ubLight)" opacity="0"/>
+            <rect x="122" y="250" width="276" height="24" rx="6" fill="#2a0b45"/>
+            <g clip-path="url(#ubClip)"><g id="ubCard" style="transform:translateY(170px)">
+              <rect x="150" y="118" width="220" height="136" rx="18" fill="url(#ubCardG)" stroke="#E9DDF6" stroke-opacity=".35"/>
+              <image href="img/lhama.png" x="172" y="148" width="58" height="67"/>
+              <text x="240" y="196" font-family="Outfit" font-weight="700" font-size="40" letter-spacing="-1.6" fill="#fff">kuzco</text>
+              <text x="242" y="222" font-family="Outfit" font-size="15" fill="#E9DDF6">imports</text>
+            </g></g>
+            <rect x="110" y="258" width="300" height="196" rx="14" fill="url(#ubBody)"/>
+            <rect x="110" y="258" width="300" height="196" rx="14" fill="none" stroke="#E9DDF6" stroke-opacity=".18"/>
+            <image href="img/lhama.png" x="140" y="370" width="52" height="60" opacity=".18"/>
+            <text x="380" y="434" text-anchor="end" font-family="Outfit" font-weight="600" font-size="14" fill="#E9DDF6" opacity=".55">Lacrado. Original. Seu.</text>
+            <rect id="ubTapeLow" x="246" y="258" width="28" height="110" fill="#E9DDF6" opacity=".55" style="transform-origin:260px 258px"/>
+            <g id="ubLid" style="transform-origin:96px 262px">
+              <rect x="96" y="216" width="328" height="50" rx="12" fill="url(#ubLidG)"/>
+              <rect x="96" y="216" width="328" height="50" rx="12" fill="none" stroke="#E9DDF6" stroke-opacity=".28"/>
+              <rect x="246" y="216" width="28" height="50" fill="#E9DDF6" opacity=".55"/>
+              <g transform="translate(260,262) rotate(-10)">
+                <circle r="52" fill="#781CB9" stroke="#E9DDF6" stroke-width="3"/>
+                <circle r="30" fill="none" stroke="#E9DDF6" stroke-opacity=".6" stroke-width="1.5"/>
+                <text font-family="Outfit" font-weight="700" font-size="10.5" letter-spacing="2" fill="#fff"><textPath href="#ubSealPath">ORIGINAL • LACRADO • KUZCO IMPORTS •</textPath></text>
+                <image href="img/lhama.png" x="-19" y="-22" width="38" height="44"/>
+              </g>
+            </g>
+          </svg>
+          <div class="ub-card" data-at=".06" style="--x:0%;--y:40%"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg><b>Lacrado de fábrica</b><p>Caixa original, sem violação, do jeito que saiu da fabricante.</p></div>
+          <div class="ub-card r" data-at=".3" style="--x:0%;--y:14%"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg><b>Selo Kuzco</b><p>O adesivo redondo da Kuzco fecha a sua embalagem.</p></div>
+          <div class="ub-card" data-at=".55" style="--x:0%;--y:72%"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg><b>Original de verdade</b><p>Procedência que você pode conferir no site oficial da marca.</p></div>
+          <div class="ub-card r" data-at=".82" style="--x:0%;--y:58%"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.8 7L4 20l1.1-4.6A8 8 0 1 1 21 12Z"/></svg><b>Depois da compra também</b><p>Ficou com dúvida? A conversa continua no pós-venda.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band dark" id="como-funciona">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="kick"><b>03</b>Como funciona</span><h2>Do primeiro oi <span class="hl">ao <span class="nw">pós-venda.</span></span></h2></div>
+      <p class="lead">Sem carrinho, sem robô. Você conversa com a gente no WhatsApp, tira as dúvidas e só fecha quando estiver seguro.</p>
+    </div>
+    <div class="stepper" id="stepper">
+      <div class="st-tabs" role="tablist" aria-label="Etapas do pedido" id="stTabs"></div>
+      <div class="st-bar" aria-hidden="true"><i id="stFill"></i></div>
+      <div class="st-panel" role="tabpanel" id="stPanel" aria-live="polite">
+        <div class="st-copy"><span class="st-k" id="stK"></span><h3 id="stT"></h3><p id="stD"></p><a class="btn w" data-wa="Oi! Vim pelo site da Kuzco e queria fazer um pedido." href="#">Mandar um oi</a></div>
+        <div class="st-chat" id="stChat" aria-label="Exemplo de conversa"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="confere" style="background:#190928">
+  <div class="wrap">
+    <div class="head">
+      <div><span class="kick"><b>04</b>Confira o lacre</span><h2>É lacrado <span class="hl">mesmo?</span></h2></div>
+      <p class="lead">Antes de abrir a caixa do seu iPhone, faz esse checklist rápido. Vale pra compra na Kuzco e em qualquer lugar.</p>
+    </div>
+    <div class="check">
+      <div class="ck"><div class="vis"><div style="display:grid;gap:22px;justify-items:center"><span class="tab" style="transform:rotate(-6deg)">PUXE</span><span class="tab" style="transform:rotate(4deg) translateX(30px)">PUXE</span></div></div><div class="tx"><span class="k">01</span><h3>O lacre</h3><p>As <b>fitas de abertura</b> da base precisam estar inteiras: sem rasgo e sem cola.</p></div></div>
+      <div class="ck"><div class="vis"><div class="lbl"><span style="opacity:.6">Etiqueta da caixa</span><b>F2LX••••Q1M</b>IMEI 35 •••••• 4821 7</div></div><div class="tx"><span class="k">02</span><h3>IMEI e série</h3><p>Os números da etiqueta têm que bater com os de <b>Ajustes › Geral › Sobre</b>.</p></div></div>
+      <div class="ck"><div class="vis"><div class="url"><div class="bar"><svg class="ic" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>checkcoverage.apple.com</div><div class="in"><span>F2LX••••Q1M</span><i>Continuar</i></div></div></div><div class="tx"><span class="k">03</span><h3>Site oficial</h3><p>Coloca o número de série em <b>checkcoverage.apple.com</b> e confere modelo e garantia.</p></div></div>
+      <div class="ck"><div class="vis"><div class="flags"><span><svg class="ic" viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Caixa sem etiqueta</span><span><svg class="ic" viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>“Só hoje, corre!”</span><span><svg class="ic" viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>Some depois do Pix</span><span class="ok"><svg class="ic" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Mostra tudo antes</span></div></div><div class="tx"><span class="k">04</span><h3>Procedência</h3><p>Preço bom demais e vendedor que some depois do Pix? <b>Desconfia.</b></p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="band dark" id="instagram">
+  <div class="wrap ig">
+    <div>
+      <span class="kick"><b>05</b>Instagram</span>
+      <h2>Acompanha a <span class="hl">Kuzco.</span></h2>
+      <p class="lead" style="margin:22px 0 30px">Novidades, chegadas e dicas pra comprar importado com tranquilidade, tudo no nosso perfil.</p>
+      <a class="btn p" href="https://www.instagram.com/kuzco.imports/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@kuzco.imports</a>
+    </div>
+    <div class="feed">
+      <a href="https://www.instagram.com/kuzco.imports/" target="_blank" rel="noopener"><img src="img/ig-1.webp" alt="Post: Lacrado. Original. Seu."></a>
+      <a href="https://www.instagram.com/kuzco.imports/" target="_blank" rel="noopener"><img src="img/ig-2.webp" alt="Post: É lacrado mesmo?"></a>
+      <a href="https://www.instagram.com/kuzco.imports/" target="_blank" rel="noopener"><img src="img/ig-3.webp" alt="Post: O que eu encontro na Kuzco?"></a>
+      <a href="https://www.instagram.com/kuzco.imports/" target="_blank" rel="noopener"><img src="img/ig-4.webp" alt="Post: chame no WhatsApp"></a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="faq" style="background:#190928">
+  <div class="wrap faq">
+    <div class="side">
+      <span class="kick"><b>06</b>Dúvidas</span>
+      <h2>Perguntas <span class="hl">frequentes.</span></h2>
+      <p class="lead" style="margin-top:22px">Não achou a sua aqui? Pergunta direto pra gente.</p>
+      <a class="btn p" data-wa="Oi! Tenho uma dúvida sobre a Kuzco." href="#">Tirar dúvida no WhatsApp</a>
+    </div>
+    <div class="qa" id="qa"></div>
+  </div>
+</section>
+
+<section class="band final">
+  <img class="wm" src="img/lhama.png" alt="" width="435" height="500">
+  <div class="wrap">
+    <h2>Já sabe qual vai ser o seu <span class="d">importado Kuzco?</span></h2>
+    <p class="lead">Chama a gente no WhatsApp e confere o que está disponível hoje.</p>
+    <div class="ctas"><a class="btn w" data-wa="Oi! Vim pelo site e já sei o que quero 😄" href="#">Chamar no WhatsApp</a><a class="btn g" href="#produtos">Ver produtos</a></div>
+    <p class="hand">a gente responde rapidinho ↑</p>
+  </div>
+</section>
+</main>
+
+<footer class="band" style="padding-block:24px calc(28px + env(safe-area-inset-bottom,0px))">
+  <div class="wrap fcard">
+    <div class="ft">
+      <div><a class="logo" href="#topo" aria-label="Kuzco Imports, voltar ao topo"><img src="img/lhama.png" alt="" width="30" height="34"><span class="w">kuzco</span><span class="i">imports</span></a><p class="tagl">Importados com procedência: Apple, eletrônicos e perfumes árabes. Lacrado. Original. Seu.</p></div>
+      <div><p class="fh">Loja</p><ul><li><a href="#produtos">Produtos</a></li><li><a href="#entrega">A embalagem</a></li><li><a href="#como-funciona">Como funciona</a></li><li><a href="#faq">Dúvidas</a></li></ul></div>
+      <div><p class="fh">Produtos</p><ul><li><a data-wa="Oi! Queria ver os iPhones disponíveis." href="#">iPhone</a></li><li><a data-wa="Oi! Queria ver os fones e acessórios disponíveis." href="#">Fones e acessórios</a></li><li><a data-wa="Oi! Queria receber o catálogo de perfumes árabes." href="#">Perfumes árabes</a></li></ul></div>
+      <div><p class="fh">Fale com a gente</p><ul><li><a data-wa="Oi! Vim pelo site da Kuzco." href="#">WhatsApp</a></li><li><a href="https://www.instagram.com/kuzco.imports/" target="_blank" rel="noopener">Instagram @kuzco.imports</a></li></ul></div>
+    </div>
+    <div class="warn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 20h20L12 3Z"/><path d="M12 10v4M12 17h.01"/></svg><span><b>Cuidado com golpes.</b> A Kuzco só atende pelo WhatsApp e pelo Instagram oficiais deste site. Antes de qualquer pagamento, confira se está falando com a gente.</span></div>
+    <div class="legal"><span>© 2026 Kuzco Imports. Todos os direitos reservados.</span><span>Lacrado. Original. Seu.</span></div>
+  </div>
+</footer>
+
+<a class="fab" data-wa="Oi! Vim pelo site da Kuzco." href="#" aria-label="Chamar no WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.8 14.1c-.2.7-1.4 1.3-2 1.4-.5.1-1.2.1-1.9-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5.1-4.5-.1-.2-1.2-1.6-1.2-3s.8-2.2 1-2.5c.3-.3.6-.4.8-.4h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.3 0 .5l-.3.5-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.6-.1l.9-1.1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.1.1.6-.1 1.3Z"/></svg></a>
+
+<script>
+{
+/* Troque pelo número oficial (só dígitos, com 55 + DDD). */
+const WHATSAPP = '5500000000000';
+const wa = t => 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(t);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+const ART = {
+  iphone:'<svg viewBox="0 0 120 240"><rect x="2" y="2" width="116" height="236" rx="22" fill="#cbb8e2"/><rect x="5" y="5" width="110" height="230" rx="19.5" fill="#3a1663"/><path d="M5 70 Q60 36 115 22 V5 H5Z" fill="#fff" opacity=".07"/><rect x="12" y="12" width="52" height="54" rx="14" fill="#2a0f48" stroke="#E9DDF6" stroke-opacity=".25"/><g fill="#0d0516" stroke="#7a52a8" stroke-width="1.6"><circle cx="27" cy="27" r="10"/><circle cx="27" cy="51" r="10"/><circle cx="50" cy="39" r="10"/></g><circle cx="52" cy="57" r="3" fill="#E9DDF6" opacity=".5"/></svg>',
+  fones:'<svg viewBox="0 0 140 130"><rect x="6" y="8" width="128" height="116" rx="38" fill="#f4eefb"/><path d="M6 46 H134" stroke="#a48cc4" stroke-width="1.6"/><path d="M14 30 Q70 14 126 30" stroke="#fff" stroke-width="5" fill="none" opacity=".8" stroke-linecap="round"/><circle cx="70" cy="76" r="3.4" fill="#78d68e"/></svg>',
+  watch:'<svg viewBox="0 0 120 220"><rect x="30" y="0" width="60" height="60" rx="10" fill="#5a128c"/><rect x="30" y="160" width="60" height="60" rx="10" fill="#5a128c"/><rect x="14" y="42" width="92" height="136" rx="28" fill="#cbb8e2"/><rect x="20" y="48" width="80" height="124" rx="23" fill="#0d0516"/><rect x="106" y="80" width="7" height="26" rx="3" fill="#cbb8e2"/><text x="60" y="104" text-anchor="middle" font-family="Outfit" font-weight="700" font-size="30" fill="#E9DDF6">10:09</text><circle cx="40" cy="138" r="10" fill="none" stroke="#B98AE8" stroke-width="5"/><circle cx="80" cy="138" r="10" fill="none" stroke="#78d68e" stroke-width="5" stroke-dasharray="40 63"/></svg>',
+  mac:'<svg viewBox="0 0 240 160"><rect x="30" y="6" width="180" height="120" rx="10" fill="#cbb8e2"/><rect x="36" y="12" width="168" height="108" rx="5" fill="#1E0B30"/><rect x="36" y="12" width="168" height="108" rx="5" fill="url(#mg)"/><defs><radialGradient id="mg" cx=".2" cy=".8" r="1"><stop offset="0" stop-color="#9a3be0"/><stop offset=".6" stop-color="#3d0a62"/><stop offset="1" stop-color="#1E0B30"/></radialGradient></defs><path d="M8 128 H232 L224 140 Q222 144 216 144 H24 Q18 144 16 140Z" fill="#e3d6f2"/><rect x="100" y="128" width="40" height="5" rx="2.5" fill="#a48cc4"/></svg>'
+};
+const ELETRO = [
+  ['iphone','iPhone','Lançamentos e modelos anteriores, lacrados.','Oi! Queria ver os iPhones disponíveis.'],
+  ['fones','AirPods e fones','Fones sem fio e acessórios originais.','Oi! Queria ver os fones e acessórios disponíveis.'],
+  ['watch','Apple Watch','Relógios inteligentes lacrados.','Oi! Queria ver os Apple Watch disponíveis.'],
+  ['mac','MacBook e iPad','Para trabalhar, estudar e criar.','Oi! Queria ver os MacBook e iPad disponíveis.']
+];
+document.getElementById('eletro').innerHTML = ELETRO.map(([k,t,d,m]) =>
+  `<a class="pc" href="${esc(wa(m))}" target="_blank" rel="noopener"><div class="art">${ART[k]}</div><h3>${esc(t)}</h3><p>${esc(d)}</p><span class="go">Consultar</span></a>`).join('') +
+  `<div class="wide"><div><b>Procurando outro eletrônico?</b><span>Fala com a gente: se não tiver agora, a gente te avisa quando chegar.</span></div><a class="btn w" href="${esc(wa('Oi! Estou procurando um eletrônico específico.'))}" target="_blank" rel="noopener">Pedir no WhatsApp</a></div>`;
+
+const PERF = [
+  ['club-de-nuit-maleka','maleka','Club de Nuit Maleka','Armaf','Feminino','Floral e frutado'],
+  ['asad-elixir','asad-elixir','Asad Elixir','Lattafa','Masculino','Ambarado e tabaco'],
+  ['yara-candy','yara-candy','Yara Candy','Lattafa','Feminino','Frutado e açucarado'],
+  ['hawas-black','hawas-black','Hawas Black','Rasasi','Masculino','Cítrico e amadeirado'],
+  ['fakhar-gold','fakhar-gold','Fakhar Gold','Lattafa','Unissex','Cítrico e ambarado'],
+  ['yara-tous','yara-tous','Yara Tous','Lattafa','Feminino','Tropical e floral'],
+  ['royal-amber','royal-amber','Royal Amber','Orientica','Unissex','Âmbar e frutado'],
+  ['sabah','sabah-sugar','Sabah Al Ward Sugar','Al Wataniah','Feminino','Frutas vermelhas e floral'],
+  ['amber-oud','amber-oud','Amber Oud Gold Edition','Al Haramain','Unissex','Frutado e ambarado'],
+  ['lintrude','lintrude','L’Intrude','Maison Alhambra','Feminino','Floral branco e amadeirado'],
+  ['afeef','afeef','Afeef','Lattafa','Unissex','Floral e frutado'],
+  ['atheeri','atheeri','Atheeri','Lattafa','Feminino','Floral e gourmand'],
+  ['nice-girl','nice-girl','Nice Girl','Arqus','Feminino','Floral branco e gourmand'],
+  ['tharwah','tharwah-gold','Tharwah Gold','Lattafa Pride','Feminino','Floral e ambarado'],
+  ['fakhar-white','fakhar-white','Fakhar White','Lattafa','Feminino','Floral e aldeídico']
+];
+const rail = document.getElementById('rail');
+let fil = 'Todos';
+const drawRail = () => {
+  rail.innerHTML = PERF.filter(p => fil === 'Todos' || p[4] === fil).map(([id,img,n,b,g,nt]) =>
+    `<article class="pf-card"><div class="img"><img src="img/${esc(img)}.webp" alt="${esc(n)}, ${esc(b)}" width="400" height="520" loading="lazy" decoding="async"></div><span class="br">${esc(b)} · ${esc(g)}</span><h4>${esc(n)}</h4><p class="nt">${esc(nt)}</p><a class="go" href="${esc(wa('Oi! Queria saber valor e disponibilidade do perfume ' + n + '.'))}" target="_blank" rel="noopener">Consultar</a></article>`).join('');
+  rail.scrollTo({left:0});
+};
+const fs = document.getElementById('filters');
+fs.setAttribute('role','group'); fs.setAttribute('aria-label','Filtrar perfumes');
+fs.innerHTML = ['Todos','Masculino','Feminino','Unissex'].map(f => `<button type="button" aria-pressed="${f==='Todos'}">${f}</button>`).join('');
+fs.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  fil = b.textContent;
+  fs.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b));
+  drawRail();
+});
+drawRail();
+const step = d => { const c = rail.querySelector('.pf-card'); rail.scrollBy({left: d * ((c ? c.offsetWidth : 260) + 16), behavior:'smooth'}); };
+document.getElementById('prev').onclick = () => step(-1);
+document.getElementById('next').onclick = () => step(1);
+rail.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') {e.preventDefault();step(-1)} if (e.key === 'ArrowRight') {e.preventDefault();step(1)} });
+
+const MQ = ['iPhone','AirPods','Apple Watch','MacBook','iPad','Perfumes árabes','Lacrado','Original','Seu'];
+const mqHtml = MQ.map(t => `<span class="${t==='Perfumes árabes'?'am':''}">${esc(t)}<img src="img/lhama.png" alt="" width="21" height="24"></span>`).join('');
+document.getElementById('mq').innerHTML = mqHtml + mqHtml;
+
+const FAQ = [
+  ['Os produtos são originais?','Sim. Tudo o que a Kuzco vende é <b>original e com procedência</b>. Nos produtos Apple, você mesmo pode conferir o número de série no site oficial da Apple (checkcoverage.apple.com).'],
+  ['Os produtos vêm lacrados?','Sim. Os produtos chegam <b>lacrados de fábrica</b>, e a embalagem da Kuzco ainda vai fechada com o nosso selo. Quem abre é você.'],
+  ['Como faço um pedido?','É tudo pelo WhatsApp: você chama a gente, conta o que procura, a gente mostra o que está disponível com valores e, quando você decidir, combina pagamento e entrega.'],
+  ['Quais são as formas de pagamento?','As formas de pagamento e as condições de parcelamento são passadas no atendimento, de acordo com o produto. É só perguntar no WhatsApp.'],
+  ['Vocês entregam na minha cidade? Qual o prazo?','Chama a gente com o seu CEP que a gente confirma as opções de entrega e o prazo pra sua região.'],
+  ['Os produtos têm garantia?','Os produtos Apple têm a garantia da fabricante, que você confere pelo número de série no site oficial. Qualquer dúvida depois da compra, a gente te ajuda no pós-venda.'],
+  ['Os perfumes árabes são originais? Vendem decant?','Os perfumes são <b>originais, em frasco lacrado</b>, das marcas do nosso catálogo, como Lattafa, Armaf, Rasasi e Al Haramain. Pede o catálogo completo no WhatsApp pra ver todas as fragrâncias.'],
+  ['Vocês só vendem Apple?','Não. Além de produtos Apple, a Kuzco tem outros eletrônicos e uma linha de perfumes árabes. Se procura algo que não está no site, pergunta: a gente pode conseguir pra você.']
+];
+document.getElementById('qa').innerHTML = FAQ.map(([q,a],i) => `<details${i===0?' open':''}><summary>${esc(q)}<i></i></summary><div class="a">${a}</div></details>`).join('');
+
+
+/* unboxing */
+const ubTrack = document.getElementById('ubTrack');
+const ubLid = document.getElementById('ubLid'), ubCard = document.getElementById('ubCard'), ubTape = document.getElementById('ubTapeLow'), ubBeam = document.getElementById('ubBeam'), ubMeter = document.getElementById('ubMeter');
+const ubCards = [...document.querySelectorAll('.ub-card')];
+const hint = document.querySelector('.ub-hint');
+const mqDesk = matchMedia('(min-width:861px) and (prefers-reduced-motion:no-preference)');
+const seg = (p,a,b) => Math.min(1, Math.max(0, (p-a)/(b-a)));
+const ease = t => 1 - (1-t)**3;
+const ubDraw = p => {
+  const tape = ease(seg(p,.18,.42)), lid = ease(seg(p,.4,.72)), card = ease(seg(p,.68,.95));
+  ubTape.style.transform = `scaleY(${1-tape})`;
+  ubLid.style.transform = `translate(${-70*lid}px,${-150*lid}px) rotate(${-30*lid}deg)`;
+  ubCard.style.transform = `translateY(${170 - 205*card}px)`;
+  ubBeam.setAttribute('opacity', (lid*.9).toFixed(3));
+  ubMeter.style.transform = `scaleX(${p})`;
+  if (hint) hint.style.opacity = p > .9 ? 0 : 1;
+  ubCards.forEach(c => c.classList.toggle('on', p >= parseFloat(c.dataset.at)));
+};
+let ubRaf = 0;
+const ubTick = () => { ubRaf = 0; const r = ubTrack.getBoundingClientRect(); const span = r.height - innerHeight; ubDraw(span > 0 ? Math.min(1, Math.max(0, -r.top / span)) : 1); };
+const ubOn = () => { if (!ubRaf) ubRaf = requestAnimationFrame(ubTick); };
+const ubSvg = document.querySelector('.ub-svg');
+const ubSetup = () => { if (mqDesk.matches) { ubSvg.setAttribute('viewBox','0 0 520 520'); addEventListener('scroll', ubOn, {passive:true}); ubTick(); } else { ubSvg.setAttribute('viewBox','-40 -40 600 520'); removeEventListener('scroll', ubOn); ubDraw(1); } };
+mqDesk.addEventListener('change', ubSetup); ubSetup();
+
+/* stepper */
+const STEPS = [
+  ['Chama a gente','Manda um oi no WhatsApp dizendo o que você procura. Quem responde é gente de verdade.',[['Oi! Vim pelo site e queria tirar umas dúvidas.',0,'14:02'],['Oi! Claro, me conta o que você procura 💜',1,'14:02']]],
+  ['Confere o que tem','A gente mostra o que está disponível hoje, com valores, cores e versões. Sem pressa.',[['Tem iPhone lacrado? E o Yara Candy?',0,'14:04'],['Tem sim! Já te mando as opções disponíveis, com valores e cores.',1,'14:05']]],
+  ['Fecha o pedido','Gostou? Combina pagamento e entrega do jeito que fica melhor pra você.',[['Fechado, vou querer!',0,'14:11'],['Perfeito! Vamos combinar o pagamento e a entrega.',1,'14:11']]],
+  ['Lacrado e com selo','O produto sai lacrado de fábrica, com o selo Kuzco fechando a embalagem.',[['Seu pedido já está embalado: lacrado e com o selo Kuzco 🦙',1,'16:40'],['Que cuidado! Obrigado 😍',0,'16:42']]],
+  ['Seu','Chegou, abriu, é seu. E a gente continua do seu lado depois da compra.',[['Chegou! Lacradinho do jeito que vocês falaram.',0,'10:15'],['Que bom! Qualquer dúvida, é só chamar aqui 💜',1,'10:16']]]
+];
+const stTabs = document.getElementById('stTabs');
+stTabs.innerHTML = STEPS.map((st,i) => `<button type="button" role="tab" id="st-${i}" aria-controls="stPanel" aria-selected="${i===0}" tabindex="${i===0?0:-1}"><span class="n">${i+1}</span><span class="t">${esc(st[0])}</span></button>`).join('');
+const stBtns = [...stTabs.children];
+let stI = 0, stAuto = !matchMedia('(prefers-reduced-motion:reduce)').matches, stTimer = 0, stSeen = false;
+const stShow = i => {
+  stI = i; const [t,d,chat] = STEPS[i];
+  stBtns.forEach((b,j) => { b.setAttribute('aria-selected', j===i); b.tabIndex = j===i ? 0 : -1; b.classList.toggle('done', j<i); });
+  document.getElementById('stPanel').setAttribute('aria-labelledby','st-'+i);
+  document.getElementById('stFill').style.width = ((i+1)/STEPS.length*100) + '%';
+  document.getElementById('stK').textContent = 'passo ' + (i+1) + ' de ' + STEPS.length;
+  document.getElementById('stT').textContent = t;
+  document.getElementById('stD').textContent = d;
+  document.getElementById('stChat').innerHTML = chat.map(([m,me,h]) => `<div class="bub${me?' me':''}">${esc(m)}<small>${h}</small></div>`).join('');
+};
+const stNext = () => { clearTimeout(stTimer); if (stAuto && stSeen) stTimer = setTimeout(() => { stShow((stI+1) % STEPS.length); stNext(); }, 5200); };
+stTabs.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; stAuto = false; clearTimeout(stTimer); stShow(stBtns.indexOf(b)); });
+stTabs.addEventListener('keydown', e => { const k = e.key; if (k!=='ArrowRight' && k!=='ArrowLeft') return; e.preventDefault(); stAuto = false; clearTimeout(stTimer); const n = (stI + (k==='ArrowRight'?1:-1) + STEPS.length) % STEPS.length; stShow(n); stBtns[n].focus(); });
+new IntersectionObserver(es => es.forEach(en => { stSeen = en.isIntersecting; stSeen ? stNext() : clearTimeout(stTimer); }), {threshold:.35}).observe(document.getElementById('stepper'));
+stShow(0);
+
+
+/* link na bio: aparece só em #number (ou em /number quando hospedado) */
+const GRUPO = ''; /* cole aqui o link do grupo de ofertas */
+const grupo = document.getElementById('bioGrupo');
+if (GRUPO) grupo.href = GRUPO; else grupo.addEventListener('click', e => { if (grupo.getAttribute('href') === '#') { e.preventDefault(); grupo.querySelector('small').textContent = 'Link do grupo em breve'; } });
+const bioSec = document.getElementById('number');
+const bioRoute = () => {
+  const on = location.hash === '#number' || /\/number\/?$/.test(location.pathname);
+  document.body.classList.toggle('bio-mode', on); bioSec.hidden = !on;
+  if (on) { document.title = 'Kuzco Imports · Links'; scrollTo(0,0); } else document.title = 'Kuzco Imports';
+};
+addEventListener('hashchange', bioRoute); bioRoute();
+document.getElementById('bioSite').addEventListener('click', e => { if (/\/number\/?$/.test(location.pathname)) { e.preventDefault(); location.href = '../'; } });
+
+document.querySelectorAll('[data-wa]').forEach(a => { a.href = wa(a.dataset.wa); a.target = '_blank'; a.rel = 'noopener'; });
+
+const nav = document.getElementById('nav');
+const onScroll = () => nav.classList.toggle('on', scrollY > 20);
+addEventListener('scroll', onScroll, {passive:true}); onScroll();
+const menu = document.getElementById('menu');
+menu.onclick = () => { const o = nav.classList.toggle('open'); menu.setAttribute('aria-expanded', o); };
+addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('open')) { nav.classList.remove('open'); menu.setAttribute('aria-expanded', false); menu.focus(); } });
+const fab = document.querySelector('.fab');
+const hidden = new Set();
+const fabIO = new IntersectionObserver(es => { es.forEach(en => en.isIntersecting ? hidden.add(en.target) : hidden.delete(en.target)); fab.classList.toggle('hide', hidden.size > 0); }, {threshold: .15});
+document.querySelectorAll('.hero,.final').forEach(el => fabIO.observe(el));
+const navLinks = [...document.querySelectorAll('#links a')];
+const spy = new IntersectionObserver(es => { es.forEach(en => { if (en.isIntersecting) navLinks.forEach(a => a.getAttribute('href') === '#' + en.target.id ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')); }); }, {rootMargin: '-45% 0px -50% 0px'});
+navLinks.forEach(a => { const t = document.querySelector(a.getAttribute('href')); if (t) spy.observe(t); });
+document.getElementById('links').addEventListener('click', e => { if (e.target.closest('a')) { nav.classList.remove('open'); menu.setAttribute('aria-expanded', false); } });
+}
+</script>
+</body></html>
